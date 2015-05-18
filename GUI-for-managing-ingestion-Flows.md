@@ -38,12 +38,14 @@ Since the administrator have to login into the Server and move manually files, t
 
 The tasks needed are grouped in three sets:
 
-1. Improve the existing GUI facilities (for Reprocess and Publish flows Timeseries layers) in order to be able to follow the status and read the log of the flows. Show of the Geobatch rest API should be enough
+1. Improve the existing GUI facilities (for Reprocess and Publish flows Timeseries layers) in order to be able to follow the status and read the log of the flows.
 
 2. Configuration and Documentation of an FTP server (Users, an upload standard location...) in the slms-cookbok. The embedded Geobatch FTP server could be used.
 
 3. Implement an upload workflow for all the 4 different kind of ingestion flow.
 
+Implementation
+--------------
 
 Here is provided an informal description of the workflow:
 
@@ -68,10 +70,6 @@ This form of course will be different depending on the type of layer the user wa
 
    * *Vector data*
 
-Implementation
---------------
-
-TODO
 
 Participants
 ------------
