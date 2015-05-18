@@ -61,7 +61,6 @@ the FTP user password should be configurable in the dna.json before run the cook
 The admin must be able to upload the GeoTiff from FTP (in case the file is very big) or directly from the Admin GUI (HTTP) then the Ingestion flow should be started through the admin interface without manually copy any files in the GeoBatch watch dir.
 
 The first step of the UI upload workflow will ask to the user to upload a file or select one already uploaded.
-Once the user has selected/provided the data (a single geotif file or a zip which contains .shp .dbf .shx and .prj shapefile components) 
 
 The second step consist in a form which ask for the metadata related to the data. 
 This form of course will be different depending on the type of layer the user want to ingest.
