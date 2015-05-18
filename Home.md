@@ -1,7 +1,7 @@
 
 ## Technical proposals for improvements
 
-Opened proposals
+Work in Progress proposals
 
 * [GUI for managing ingestion flows](https://github.com/slms4redd/admin-interface/wiki/GUI-for-managing-ingestion-Flows)
 
