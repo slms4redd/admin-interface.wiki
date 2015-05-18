@@ -42,11 +42,11 @@ The features should be added are:
 
    * *Vector data*
 
-* Timeseries layers
+* **Timeseries layers**
 
    * *Raster data*
 
-   * **Vector data**
+   * *Vector data*
 
 Implementation
 --------------
