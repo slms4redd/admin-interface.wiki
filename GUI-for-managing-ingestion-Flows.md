@@ -1,8 +1,6 @@
-GUI for managing ingestion Flows
-================================
+# GUI for managing ingestion Flows
 
-Overview
---------
+## Overview
 
 The objective of this proposal is to define a set of new GUI features that must be added to the application in order to avoid the need for server login to import new data.
 
@@ -29,8 +27,7 @@ https://github.com/slms4redd/admin-interface/issues/24
 https://github.com/slms4redd/admin-interface/issues/25
 
 
-Motivations
------------
+## Motivations
 
 The SLMS platform provides a very basic GUI to the administrator user in order to run the data Ingestion flows.
 
@@ -44,16 +41,15 @@ The tasks needed are grouped in three sets:
 
 3. Implement an **upload workflow** for all the 4 different kind of ingestion flow.
 
-Implementation
---------------
+## Implementation
 
-# 1) Improve the existing GUI facilities
+### 1) Improve the existing GUI facilities
 
-# 2) Configuration and Documentation of an FTP server
+### 2) Configuration and Documentation of an FTP server
 
 Use the embedded Geobatch FTP server.
 
-# 3) upload workflow
+### 3) upload workflow
 
 The admin must be able to upload the GeoTiff from FTP (in case the file is very big) or directly from the Admin GUI (HTTP). 
 
