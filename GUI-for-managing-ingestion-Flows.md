@@ -47,13 +47,13 @@ The tasks needed are grouped in three sets:
 Implementation
 --------------
 
-### 1) Improve the existing GUI facilities
+# 1) Improve the existing GUI facilities
 
-### 2) Configuration and Documentation of an FTP server
+# 2) Configuration and Documentation of an FTP server
 
 Use the embedded Geobatch FTP server.
 
-### 3) upload workflow
+# 3) upload workflow
 
 The admin must be able to upload the GeoTiff from FTP (in case the file is very big) or directly from the Admin GUI (HTTP). 
 
