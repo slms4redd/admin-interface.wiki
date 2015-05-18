@@ -47,11 +47,14 @@ The tasks needed are grouped in three sets:
 
 Using the [GeoBatch REST interface](https://github.com/geosolutions-it/geobatch/blob/master/src/doc/source/developers/restinterface.rst) is possible to get the list of all the  flow runs (aka Consumers) and get their status and Log.
 
-The **reprocess** and **publish** flows will have to show all the executing/executed instances in a related [Boostrap collapsible accordion panel](http://getbootstrap.com/javascript/#collapse-example-accordion) displaying all the consumers in a [http://getbootstrap.com/css/#tables](Bootstrap Table): The status will be displayed in a column of the table, another column will show a button that allows to open a [Bootstrap modal](http://getbootstrap.com/javascript/#modals-examples) showing the consumer log
+The **reprocess** and **publish** flows will have to show all the executing/executed instances in a related [Boostrap collapsible accordion](http://getbootstrap.com/javascript/#collapse-example-accordion) displaying all the consumers in a [Bootstrap Table](http://getbootstrap.com/css/#tables): The status will be displayed in a column of the table, another column will show a button that allows to open a [Bootstrap modal](http://getbootstrap.com/javascript/#modals-examples) showing the consumer log.
 
 #### 2) Configuration and Documentation of an FTP server
 
-Use the embedded Geobatch FTP server.
+The embedded Geobatch FTP server could be used, this imply that no FTP server must be deployed but since it's not used at the moment it must be [properly configured and a default user must be created](https://github.com/geosolutions-it/geobatch/blob/master/src/doc/source/basics/ftpUsage.rst). 
+
+All these configurations must be handled with the chef slms-cookbook and 
+the FTP user password should be configurable in the dna.json before run the cookbook.
 
 #### 3) upload workflow
 
