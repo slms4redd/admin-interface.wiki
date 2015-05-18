@@ -38,16 +38,22 @@ Since the administrator have to login into the Server and move manually files, t
 
 The tasks needed are grouped in three sets:
 
-1. Improve the existing GUI facilities (for Reprocess and Publish flows Timeseries layers) in order to be able to follow the status and read the log of the flows.
+1. **Improve the existing GUI facilities** for Reprocess and Publish flows Timeseries layers in order to be able to follow the status and read the log of the flows.
 
-2. Configuration and Documentation of an FTP server (Users, an upload standard location...) in the slms-cookbok. The embedded Geobatch FTP server could be used.
+2. **Configuration and Documentation of an FTP server** (Users, an upload standard location...) in the slms-cookbok. 
 
-3. Implement an upload workflow for all the 4 different kind of ingestion flow.
+3. Implement an **upload workflow** for all the 4 different kind of ingestion flow.
 
 Implementation
 --------------
 
-Here is provided an informal description of the workflow:
+### 1) Improve the existing GUI facilities
+
+### 2) Configuration and Documentation of an FTP server
+
+Use the embedded Geobatch FTP server.
+
+### 3) upload workflow
 
 The admin must be able to upload the GeoTiff from FTP (in case the file is very big) or directly from the Admin GUI (HTTP). 
 
