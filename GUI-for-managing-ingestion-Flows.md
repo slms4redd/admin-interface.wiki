@@ -25,20 +25,40 @@ In Progress
 #### Links
 
 https://github.com/slms4redd/admin-interface/issues/24
+
 https://github.com/slms4redd/admin-interface/issues/25
 
 
 Motivations
 -----------
 
-The SLMS platform provides a very basic GUI to the administrator user in order to run the data Ingestion flows. 
-Since the administrator have to login into the Server and move manually files, tail logs, perform upload with tools like scp the skills required to work as SLMS administrator are too much Sysadmin oriented.
+The SLMS platform provides a very basic GUI to the administrator user in order to run the data Ingestion flows.
 
-The features should be added are:
+Since the administrator have to login into the Server and move manually files, tail logs, perform upload with tools like scp the skills required to work as SLMS administrator are too much IT oriented.
+
+The tasks needed are grouped in three sets:
+
+1. Improve the existing GUI facilities (for Reprocess and Publish flows Timeseries layers) in order to be able to follow the status and read the log of the flows. Show of the Geobatch rest API should be enough
+
+2. Configuration and Documentation of an FTP server (Users, an upload standard location...) in the slms-cookbok. The embedded Geobatch FTP server could be used.
+
+3. Implement an upload workflow for all the 4 different kind of ingestion flow.
+
+
+Here is provided an informal description of the workflow:
+
+The admin must be able to upload the GeoTiff from FTP (in case the file is very big) or directly from the Admin GUI (HTTP). 
+
+The first step of the UI workflow will ask to the user to upload a file or select one already uploaded.
+
+Once the user has selected/provided the data (a single geotif file or a zip which contains .shp .dbf .shx and .prj shapefile components) The second step will be a form which ask for the metadata related to the data. 
+This form of course will be different depending on the type of layer the user want to ingest.
+
+
 
 * **Static layers**
 
-   * *Raster data* The admin must be able to upload from the 
+   * *Raster data* 
 
    * *Vector data*
 
