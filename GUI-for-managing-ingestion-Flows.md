@@ -4,23 +4,23 @@
 
 The objective of this proposal is to define a set of new GUI features that must be added to the application in order to avoid the need for server login to import new data.
 
-#### Proposed By
+**Proposed By**
 
 Damiano Giampaoli
 
-#### Proposal Type
+**Proposal Type**
 
 User Interface Improvements
 
-#### Assigned to release
+**Assigned to release**
 
 Next release
 
-#### State
+**State**
 
 In Progress
 
-#### Links
+**Links**
 
 https://github.com/slms4redd/admin-interface/issues/24
 
@@ -73,8 +73,7 @@ This form of course will be different depending on the type of layer the user wa
    * *Vector data*
 
 
-Participants
-------------
+## Participants
 
 -   Damiano Giampaoli
 -   Alessio Alfonsetti
