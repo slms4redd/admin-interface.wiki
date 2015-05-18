@@ -39,7 +39,7 @@ The tasks needed are grouped in three sets:
 
 2. **Configuration and Documentation of an FTP server** (Users, an upload standard location...) in the slms-cookbok. 
 
-3. Implement an **upload workflow** for all the 4 different kind of ingestion flow.
+3. Implement an **Upload UI for the ingestion flows** for all the 4 different kind of ingestion flow.
 
 ## Implementation
 
@@ -56,27 +56,24 @@ The embedded Geobatch FTP server could be used, this imply that no FTP server mu
 All these configurations must be handled with the chef slms-cookbook and 
 the FTP user password should be configurable in the dna.json before run the cookbook.
 
-#### 3) upload workflow
+#### 3) Upload UI for the ingestion flows
 
-The admin must be able to upload the GeoTiff from FTP (in case the file is very big) or directly from the Admin GUI (HTTP). 
+The admin must be able to upload the GeoTiff from FTP (in case the file is very big) or directly from the Admin GUI (HTTP) then the Ingestion flow should be started through the admin interface without manually copy any files in the GeoBatch watch dir.
 
-The first step of the UI workflow will ask to the user to upload a file or select one already uploaded.
+The first step of the UI upload workflow will ask to the user to upload a file or select one already uploaded.
+Once the user has selected/provided the data (a single geotif file or a zip which contains .shp .dbf .shx and .prj shapefile components) 
 
-Once the user has selected/provided the data (a single geotif file or a zip which contains .shp .dbf .shx and .prj shapefile components) The second step will be a form which ask for the metadata related to the data. 
+The second step consist in a form which ask for the metadata related to the data. 
 This form of course will be different depending on the type of layer the user want to ingest.
 
-* **Static layers**
+The third step will ask for a confirmation of the inserted data and if the data inserted are confirmed the flow will be started.
+Note that a simple call to the [runlocal](https://github.com/geosolutions-it/geobatch/blob/master/src/doc/source/developers/restinterface.rst#run-a-flow-providing-a-file-list) rest service isn't enough, depending on the flow must be executed a proper input must be created:
 
-   * *Raster data* 
+1. In case of a **Static vector layer** the content of the provided zip (the files which compose the shapefile) must be renamed as the layername which the user specified at step 2. Another (optional) check that could be useful is an alert that notify to the admin that a layer with the provided name already exist and that it will be overridden (Schema checks?)
 
-   * *Vector data*
+2. In case of a **Static raster layer** ...Nothing special to specify here
 
-* **Timeseries layers**
-
-   * *Raster data*
-
-   * *Vector data*
-
+3. In case of a **Timeseries layers**, both raster and vector, the input package must be created (see SLSM documentation for it)
 
 ## Participants
 
