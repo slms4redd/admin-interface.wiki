@@ -36,15 +36,15 @@ Since the administrator have to login into the Server and move manually files, t
 
 The features should be added are:
 
-* Static layers
+* **Static layers**
 
-   * **Raster data** The admin must be able to upload from the 
+   * *Raster data* The admin must be able to upload from the 
 
-   * **Vector data**
+   * *Vector data*
 
 * Timeseries layers
 
-   * **Raster data**
+   * *Raster data*
 
    * **Vector data**
 
