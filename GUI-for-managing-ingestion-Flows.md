@@ -45,6 +45,10 @@ The tasks needed are grouped in three sets:
 
 #### 1) Improve the existing GUI facilities
 
+Using the [GeoBatch REST interface](https://github.com/geosolutions-it/geobatch/blob/master/src/doc/source/developers/restinterface.rst) is possible to get the list of all the  flow runs (aka Consumers) and get their status and Log.
+
+The **reprocess** and **publish** flows will have to show all the executing/executed instances in a related [Boostrap collapsible accordion panel](http://getbootstrap.com/javascript/#collapse-example-accordion) displaying all the consumers in a [http://getbootstrap.com/css/#tables](Bootstrap Table): The status will be displayed in a column of the table, another column will show a button that allows to open a [Bootstrap modal](http://getbootstrap.com/javascript/#modals-examples) showing the consumer log
+
 #### 2) Configuration and Documentation of an FTP server
 
 Use the embedded Geobatch FTP server.
@@ -57,8 +61,6 @@ The first step of the UI workflow will ask to the user to upload a file or selec
 
 Once the user has selected/provided the data (a single geotif file or a zip which contains .shp .dbf .shx and .prj shapefile components) The second step will be a form which ask for the metadata related to the data. 
 This form of course will be different depending on the type of layer the user want to ingest.
-
-
 
 * **Static layers**
 
