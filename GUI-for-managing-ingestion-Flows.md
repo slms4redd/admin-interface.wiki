@@ -38,15 +38,15 @@ The features should be added are:
 
 * Static layers
 
-   * Raster data The admin must be able to upload from the 
+   * **Raster data** The admin must be able to upload from the 
 
-   * Vector data
+   * **Vector data**
 
 * Timeseries layers
 
-   * Raster data
+   * **Raster data**
 
-   * Vector data
+   * **Vector data**
 
 Implementation
 --------------
