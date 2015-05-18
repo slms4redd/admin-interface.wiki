@@ -2,7 +2,7 @@
 
 ## Overview
 
-The objective of this proposal is to define a set of new GUI features that must be added to the application in order to avoid the need for server login to import new data.
+The objective of this proposal is to describe the functional requirements and a draft of the implementation of a set of new GUI features that must be added to the application in order to avoid the need for access to the Linux command line of the server in order to import and process import new data.
 
 **Proposed By**
 
@@ -29,15 +29,15 @@ https://github.com/slms4redd/admin-interface/issues/25
 
 ## Motivations
 
-The SLMS platform provides a very basic GUI to the administrator user in order to run the data Ingestion flows.
+The SLMS platform provides a very basic GUI to the administrator user in order to run the data management flows.
 
-Since the administrator have to login into the Server and move manually files, tail logs, perform upload with tools like scp the skills required to work as SLMS administrator are too much IT oriented.
+Since the administrator have to login into the Server and move manually files, tail logs, perform upload with tools like scp the skills required to become a SLMS administrator are too much IT oriented.
 
 The tasks needed are grouped in three sets:
 
-1. **Improve the existing GUI facilities** for Reprocess and Publish flows Timeseries layers in order to be able to follow the status and read the log of the flows.
+1. **Improve the existing GUI facilities** for Reprocess and Publish flows Timeseries layers in order to be able to follow the status and read the logs of the flows execution.
 
-2. **Configuration and Documentation of an FTP server** (Users, an upload standard location...) in the slms-cookbok. 
+2. **Configuration and Documentation of an FTP server** (Create default Users, define an upload standard location...) in the slms-cookbok. 
 
 3. Implement an **Upload UI for the ingestion flows** for all the 4 different kind of ingestion flow.
 
@@ -74,6 +74,8 @@ Note that a simple call to the [runlocal](https://github.com/geosolutions-it/geo
 2. In case of a **Static raster layer** ...Nothing special to specify here
 
 3. In case of a **Timeseries layers**, both raster and vector, the input package must be created (see SLSM documentation for it)
+
+This new GUI features must be implemented with statndrd Bootstrap components. Once the Ingestion flows are launched their execution must be controlled using the same facilities described at point 1
 
 ## Participants
 
